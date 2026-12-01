@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T03:54:31Z",
+ "updated": "2026-12-01T10:56:21Z",
  "ok": [
   "yahoo 67/67",
   "VIXCLS",
@@ -13,7 +13,7 @@
   "funds": 43,
   "trades5y": 302
  },
- "rows": 1346,
+ "rows": 1348,
  "indicators": [
   "vix",
   "credit",
