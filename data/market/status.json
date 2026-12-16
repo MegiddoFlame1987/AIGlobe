@@ -1,19 +1,21 @@
 {
- "updated": "2026-12-15T16:01:48Z",
+ "updated": "2026-12-16T09:50:54Z",
  "ok": [
-  "yahoo 67/67",
+  "yahoo 66/67",
   "VIXCLS",
   "BAA10Y",
   "T10Y2Y",
   "RMFSL"
  ],
- "failed": [],
+ "failed": [
+  "yahoo missing: UNG"
+ ],
  "g20_etfs": 19,
  "scanner": {
-  "funds": 43,
-  "trades5y": 302
+  "funds": 42,
+  "trades5y": 294
  },
- "rows": 1358,
+ "rows": 1359,
  "indicators": [
   "vix",
   "credit",
