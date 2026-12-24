@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:21:46Z",
+ "updated": "2026-12-24T02:39:31Z",
  "ok": [
   "yahoo 67/67",
   "VIXCLS",
@@ -11,9 +11,9 @@
  "g20_etfs": 19,
  "scanner": {
   "funds": 43,
-  "trades5y": 302
+  "trades5y": 303
  },
- "rows": 1364,
+ "rows": 1365,
  "indicators": [
   "vix",
   "credit",
